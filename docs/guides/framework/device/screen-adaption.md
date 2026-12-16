@@ -199,7 +199,7 @@ If you need to adapt it separately, we recommend the following:
   ```
 
 - Create a `*.w432-s.layout.js` file in the same directory as every `*.s.layout.js` file, and keep its content the same as the corresponding `*.s.layout.js` file
-- Under `assets`, use `s` as the baseline and add a `w450-s` resource directory; the resource contents can be shared with `s`
+- Under `assets`, use `s` as the baseline and add a `w432-s` resource directory; the resource contents can be shared with `s`
 - Adjust `x` and `y` according to the design draft, and adjust image `w` and `h` as needed
 
 After this configuration is applied, `getDeviceInfo` returns the actual value `432 x 514`.
